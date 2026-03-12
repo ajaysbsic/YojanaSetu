@@ -1,0 +1,28 @@
+@YojanaSetu.API_HostAddress = http://localhost:5091
+@AdminUserId = 00000000-0000-0000-0000-000000000000
+
+GET {{YojanaSetu.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{YojanaSetu.API_HostAddress}}/api/schemes/eligible-text
+Content-Type: application/json
+
+{
+	"profileText": "Age 29, annual income 250000, male farmer from Uttar Pradesh, category OBC"
+}
+
+###
+
+GET {{YojanaSetu.API_HostAddress}}/api/admin/health
+x-admin-user-id: {{AdminUserId}}
+Accept: application/json
+
+###
+
+GET {{YojanaSetu.API_HostAddress}}/api/admin/pending-approvals?take=20
+x-admin-user-id: {{AdminUserId}}
+Accept: application/json
+
+###

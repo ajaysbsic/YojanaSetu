@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, ...</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, ...</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>योजना सेतु</value></data>
+  <data name="SelectLanguage" xml:space="preserve"><value>भाषा चुनें</value></data>
+  <data name="Continue" xml:space="preserve"><value>आगे बढ़ें</value></data>
+  <data name="EligibilityTitle" xml:space="preserve"><value>पात्रता प्रश्नावली</value></data>
+  <data name="Step" xml:space="preserve"><value>चरण</value></data>
+  <data name="Of" xml:space="preserve"><value>में से</value></data>
+  <data name="Age" xml:space="preserve"><value>आयु</value></data>
+  <data name="Income" xml:space="preserve"><value>वार्षिक आय</value></data>
+  <data name="Gender" xml:space="preserve"><value>लिंग</value></data>
+  <data name="Category" xml:space="preserve"><value>श्रेणी</value></data>
+  <data name="State" xml:space="preserve"><value>राज्य</value></data>
+  <data name="OptionAny" xml:space="preserve"><value>कोई भी</value></data>
+  <data name="OptionMale" xml:space="preserve"><value>पुरुष</value></data>
+  <data name="OptionFemale" xml:space="preserve"><value>महिला</value></data>
+  <data name="CategoryAll" xml:space="preserve"><value>सभी</value></data>
+  <data name="CategoryGeneral" xml:space="preserve"><value>सामान्य</value></data>
+  <data name="CategoryOBC" xml:space="preserve"><value>ओबीसी</value></data>
+  <data name="CategorySC" xml:space="preserve"><value>एससी</value></data>
+  <data name="CategoryST" xml:space="preserve"><value>एसटी</value></data>
+  <data name="CategoryEWS" xml:space="preserve"><value>ईडब्ल्यूएस</value></data>
+  <data name="StateAll" xml:space="preserve"><value>सभी</value></data>
+  <data name="StateAndhraPradesh" xml:space="preserve"><value>आंध्र प्रदेश</value></data>
+  <data name="StateBihar" xml:space="preserve"><value>बिहार</value></data>
+  <data name="StateDelhi" xml:space="preserve"><value>दिल्ली</value></data>
+  <data name="StateGujarat" xml:space="preserve"><value>गुजरात</value></data>
+  <data name="StateKarnataka" xml:space="preserve"><value>कर्नाटक</value></data>
+  <data name="StateMaharashtra" xml:space="preserve"><value>महाराष्ट्र</value></data>
+  <data name="StateRajasthan" xml:space="preserve"><value>राजस्थान</value></data>
+  <data name="StateTamilNadu" xml:space="preserve"><value>तमिलनाडु</value></data>
+  <data name="StateUttarPradesh" xml:space="preserve"><value>उत्तर प्रदेश</value></data>
+  <data name="LastUpdated" xml:space="preserve"><value>अंतिम अपडेट</value></data>
+  <data name="DaysAgo" xml:space="preserve"><value>दिन पहले</value></data>
+  <data name="Farmer" xml:space="preserve"><value>किसान</value></data>
+  <data name="Student" xml:space="preserve"><value>छात्र</value></data>
+  <data name="Disabled" xml:space="preserve"><value>दिव्यांग</value></data>
+  <data name="BusinessOwner" xml:space="preserve"><value>व्यवसायी</value></data>
+  <data name="Next" xml:space="preserve"><value>अगला</value></data>
+  <data name="Back" xml:space="preserve"><value>वापस</value></data>
+  <data name="MatchSchemes" xml:space="preserve"><value>योजनाएँ खोजें</value></data>
+  <data name="ResultsTitle" xml:space="preserve"><value>पात्र योजनाएँ</value></data>
+  <data name="FavoritesTitle" xml:space="preserve"><value>पसंदीदा योजनाएँ</value></data>
+  <data name="ViewDetails" xml:space="preserve"><value>विवरण देखें</value></data>
+  <data name="NoResults" xml:space="preserve"><value>चयनित मानदंडों के लिए कोई योजना नहीं मिली।</value></data>
+  <data name="NoFavorites" xml:space="preserve"><value>अभी कोई पसंदीदा योजना नहीं है। योजनाओं को बुकमार्क करें और यहाँ देखें।</value></data>
+  <data name="SchemeDetails" xml:space="preserve"><value>योजना विवरण</value></data>
+  <data name="Benefits" xml:space="preserve"><value>लाभ</value></data>
+  <data name="RequiredDocuments" xml:space="preserve"><value>आवश्यक दस्तावेज़</value></data>
+  <data name="ApplyNow" xml:space="preserve"><value>अभी आवेदन करें</value></data>
+  <data name="ValidationError" xml:space="preserve"><value>कृपया वर्तमान चरण के लिए सही जानकारी भरें।</value></data>
+  <data name="CachedMode" xml:space="preserve"><value>कैश परिणाम दिखाए जा रहे हैं (ऑफ़लाइन मोड)।</value></data>
+  <data name="HomeTitle" xml:space="preserve"><value>योजनाएँ खोजें</value></data>
+  <data name="HomeSubtitle" xml:space="preserve"><value>अपने लिए उपयुक्त योजनाओं तक जल्दी पहुँचें</value></data>
+  <data name="CheckEligibility" xml:space="preserve"><value>पात्रता जांचें</value></data>
+  <data name="SchemesForFarmers" xml:space="preserve"><value>किसानों के लिए योजनाएँ</value></data>
+  <data name="SchemesForStudents" xml:space="preserve"><value>छात्रों के लिए योजनाएँ</value></data>
+  <data name="SchemesForWomen" xml:space="preserve"><value>महिलाओं के लिए योजनाएँ</value></data>
+  <data name="TrendingSchemes" xml:space="preserve"><value>ट्रेंडिंग योजनाएँ</value></data>
+  <data name="HomeUsingCache" xml:space="preserve"><value>होम डेटा कैश से दिखाया जा रहा है (ऑफ़लाइन मोड)।</value></data>
+  <data name="MatchScore" xml:space="preserve"><value>मैच स्कोर</value></data>
+  <data name="FindingSchemes" xml:space="preserve"><value>योजनाएँ खोजी जा रही हैं...</value></data>
+  <data name="LoadingResults" xml:space="preserve"><value>परिणाम लोड हो रहे हैं...</value></data>
+  <data name="SearchingOfficial" xml:space="preserve"><value>स्थानीय परिणाम नहीं मिले। आधिकारिक स्रोत देखे जा रहे हैं...</value></data>
+  <data name="OfficialResultsMode" xml:space="preserve"><value>सरकारी आधिकारिक स्रोतों से योजनाएँ दिखाई जा रही हैं।</value></data>
+  <data name="SplashTagline" xml:space="preserve"><value>कुछ मिनटों में सरकारी योजनाएँ खोजें</value></data>
+</root>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:YojanaSetu.Mobile.ViewModels"
+             x:Class="YojanaSetu.Mobile.Views.Pages.HomePage"
+             x:DataType="viewModels:HomeViewModel">
+
+    <Grid>
+        <ScrollView Padding="16,16,16,24">
+            <VerticalStackLayout Spacing="12">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <VerticalStackLayout Grid.Column="0" Spacing="2">
+                        <Label Text="{Binding Title}" Style="{StaticResource PageTitleLabel}" Margin="0,0,0,0" />
+                        <Label Text="{Binding Subtitle}" Style="{StaticResource SecondaryLabel}" />
+                    </VerticalStackLayout>
+                    <Label Grid.Column="1"
+                           Text="{Binding FavoritesButtonText}"
+                           Style="{StaticResource SecondaryLabel}"
+                           VerticalOptions="Center"
+                           HorizontalOptions="End">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding OpenFavoritesCommand}" />
+                        </Label.GestureRecognizers>
+                    </Label>
+                </Grid>
+
+                <Label Text="{Binding CacheStatusText}" TextColor="{StaticResource Warning}" IsVisible="{Binding CacheStatusText, Converter={StaticResource StringNotEmptyConverter}}" />
+
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding CheckEligibilityText}" Style="{StaticResource SectionLabel}" />
+                        <Button Text="{Binding CheckEligibilityText}" Command="{Binding OpenEligibilityCommand}" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding SchemesForFarmersText}" Style="{StaticResource SectionLabel}" />
+                        <Button Text="{Binding SchemesForFarmersText}" Command="{Binding OpenFarmersCommand}" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding SchemesForStudentsText}" Style="{StaticResource SectionLabel}" />
+                        <Button Text="{Binding SchemesForStudentsText}" Command="{Binding OpenStudentsCommand}" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding SchemesForWomenText}" Style="{StaticResource SectionLabel}" />
+                        <Button Text="{Binding SchemesForWomenText}" Command="{Binding OpenWomenCommand}" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding TrendingSchemesText}" Style="{StaticResource SectionLabel}" />
+                        <CollectionView ItemsSource="{Binding TrendingPreview}" SelectionMode="None">
+                            <CollectionView.ItemTemplate>
+                                <DataTemplate>
+                                    <Label Text="{Binding .}" Style="{StaticResource SecondaryLabel}" />
+                                </DataTemplate>
+                            </CollectionView.ItemTemplate>
+                        </CollectionView>
+                        <Button Text="{Binding TrendingSchemesText}" Command="{Binding OpenTrendingCommand}" />
+                    </VerticalStackLayout>
+                </Frame>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Grid IsVisible="{Binding IsBusy}" BackgroundColor="#70000000">
+            <Frame Padding="16" CornerRadius="16" BackgroundColor="{StaticResource CardBackground}" HorizontalOptions="Center" VerticalOptions="Center" BorderColor="#2D3B54">
+                <VerticalStackLayout Spacing="12" HorizontalOptions="Center">
+                    <ActivityIndicator IsRunning="{Binding IsBusy}" Color="{StaticResource IndiaWhite}" WidthRequest="34" HeightRequest="34" />
+                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="0" WidthRequest="54" HeightRequest="4" HorizontalOptions="Center">
+                        <BoxView Grid.Column="0" Color="{StaticResource IndiaSaffron}" CornerRadius="2" />
+                        <BoxView Grid.Column="1" Color="{StaticResource IndiaWhite}" CornerRadius="2" />
+                        <BoxView Grid.Column="2" Color="{StaticResource IndiaGreen}" CornerRadius="2" />
+                    </Grid>
+                    <Label Text="{Binding LoadingText}" Style="{StaticResource SecondaryLabel}" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+        </Grid>
+    </Grid>
+</ContentPage>

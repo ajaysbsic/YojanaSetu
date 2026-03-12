@@ -1,0 +1,34 @@
+services:
+  yojanasetu.api:
+    build:
+      context: .
+      dockerfile: src/YojanaSetu.API/Dockerfile
+    container_name: yojanasetu-api
+    ports:
+      - "5000:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: Host=yojanasetu.db;Port=5432;Database=yojanasetu;Username=postgres;Password=postgres
+    depends_on:
+      yojanasetu.db:
+        condition: service_healthy
+
+  yojanasetu.db:
+    image: postgres:16-alpine
+    container_name: yojanasetu-db
+    environment:
+      POSTGRES_DB: yojanasetu
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - yojanasetu_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d yojanasetu"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  yojanasetu_pgdata:

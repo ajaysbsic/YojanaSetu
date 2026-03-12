@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:YojanaSetu.Mobile.Models.Ui"
+             xmlns:viewModels="clr-namespace:YojanaSetu.Mobile.ViewModels"
+             x:Class="YojanaSetu.Mobile.Views.Pages.FavoritesPage"
+             x:Name="PageRoot"
+             x:DataType="viewModels:FavoritesViewModel">
+
+    <Grid Padding="16,16,16,24">
+        <Grid RowDefinitions="Auto,*" RowSpacing="8">
+            <Label Grid.Row="0" Text="{Binding TitleWithCount}" Style="{StaticResource PageTitleLabel}" />
+
+            <CollectionView Grid.Row="1"
+                            x:Name="FavoritesCollectionView"
+                            ItemsSource="{Binding Favorites}"
+                            SelectionMode="None"
+                            VerticalOptions="FillAndExpand">
+                <CollectionView.EmptyView>
+                    <Label Text="{Binding EmptyText}" HorizontalOptions="Center" VerticalOptions="Center" Style="{StaticResource SecondaryLabel}" />
+                </CollectionView.EmptyView>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:SchemeListItem">
+                        <Frame Style="{StaticResource CardFrame}">
+                            <VerticalStackLayout Spacing="8">
+                                <Grid ColumnDefinitions="*,Auto">
+                                    <Label Grid.Column="0" Text="{Binding Name}" Style="{StaticResource SectionLabel}" />
+                                    <Button Grid.Column="1"
+                                            Style="{StaticResource OutlineButton}"
+                                            Text="{Binding IsBookmarked, Converter={StaticResource FavoriteStateTextConverter}}"
+                                            Command="{Binding Source={x:Reference PageRoot}, Path=BindingContext.ToggleBookmarkCommand}"
+                                            CommandParameter="{Binding .}" />
+                                </Grid>
+
+                                <Label Text="{Binding Description}" Style="{StaticResource SecondaryLabel}" LineBreakMode="WordWrap" />
+                                <Label Text="{Binding LastUpdatedText}" Style="{StaticResource SecondaryLabel}" />
+
+                                <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8" Margin="0,8,0,0">
+                                    <Button Grid.Column="0"
+                                            Text="{Binding Source={x:Reference PageRoot}, Path=BindingContext.ViewDetailsText}"
+                                            Command="{Binding Source={x:Reference PageRoot}, Path=BindingContext.ViewDetailsCommand}"
+                                            CommandParameter="{Binding .}" />
+
+                                    <Button Grid.Column="1"
+                                            Style="{StaticResource OutlineButton}"
+                                            Text="WhatsApp"
+                                            Command="{Binding Source={x:Reference PageRoot}, Path=BindingContext.ShareWhatsAppCommand}"
+                                            CommandParameter="{Binding .}" />
+                                </Grid>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </Grid>
+
+        <Grid IsVisible="{Binding IsLoading}" BackgroundColor="#70000000">
+            <Frame Padding="16" CornerRadius="16" BackgroundColor="{StaticResource CardBackground}" HorizontalOptions="Center" VerticalOptions="Center" BorderColor="#2D3B54">
+                <VerticalStackLayout Spacing="12" HorizontalOptions="Center">
+                    <ActivityIndicator IsRunning="{Binding IsLoading}" Color="{StaticResource IndiaWhite}" WidthRequest="34" HeightRequest="34" />
+                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="0" WidthRequest="54" HeightRequest="4" HorizontalOptions="Center">
+                        <BoxView Grid.Column="0" Color="{StaticResource IndiaSaffron}" CornerRadius="2" />
+                        <BoxView Grid.Column="1" Color="{StaticResource IndiaWhite}" CornerRadius="2" />
+                        <BoxView Grid.Column="2" Color="{StaticResource IndiaGreen}" CornerRadius="2" />
+                    </Grid>
+                    <Label Text="{Binding LoadingText}" Style="{StaticResource SecondaryLabel}" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+        </Grid>
+    </Grid>
+</ContentPage>

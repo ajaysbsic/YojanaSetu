@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="YojanaSetu.Mobile.Views.Pages.SplashPage"
+             BackgroundColor="{StaticResource Background}">
+
+    <Grid Padding="16,16,16,24">
+        <VerticalStackLayout Spacing="12" HorizontalOptions="Center" VerticalOptions="Center">
+            <Image x:Name="LogoImage"
+                   Source="yojanasetu_logo.svg"
+                   WidthRequest="132"
+                   HeightRequest="132"
+                   Scale="0.88" />
+
+            <Label x:Name="TitleLabel"
+                   FontFamily="OpenSansSemibold"
+                   FontSize="34"
+                   TextColor="{StaticResource TextPrimary}"
+                   HorizontalTextAlignment="Center" />
+
+            <Label x:Name="TaglineLabel"
+                   FontFamily="OpenSansRegular"
+                   FontSize="15"
+                   TextColor="{StaticResource TextSecondary}"
+                   HorizontalTextAlignment="Center" />
+
+            <ActivityIndicator IsRunning="True" Color="{StaticResource IndiaWhite}" WidthRequest="32" HeightRequest="32" Margin="0,6,0,0" />
+            <Grid ColumnDefinitions="*,*,*" ColumnSpacing="0" WidthRequest="54" HeightRequest="4" HorizontalOptions="Center">
+                <BoxView Grid.Column="0" Color="{StaticResource IndiaSaffron}" CornerRadius="2" />
+                <BoxView Grid.Column="1" Color="{StaticResource IndiaWhite}" CornerRadius="2" />
+                <BoxView Grid.Column="2" Color="{StaticResource IndiaGreen}" CornerRadius="2" />
+            </Grid>
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

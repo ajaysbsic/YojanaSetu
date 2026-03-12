@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:YojanaSetu.Mobile.ViewModels"
+             x:Class="YojanaSetu.Mobile.Views.Pages.SchemeDetailPage"
+             x:DataType="viewModels:SchemeDetailViewModel">
+
+    <ScrollView Padding="16,16,16,24">
+        <VerticalStackLayout Spacing="12">
+            <Label Text="{Binding DetailsTitle}" Style="{StaticResource PageTitleLabel}" />
+
+            <Frame Style="{StaticResource CardFrame}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding Title}" Style="{StaticResource SectionLabel}" />
+                    <Label Text="{Binding Description}" Style="{StaticResource SecondaryLabel}" LineBreakMode="WordWrap" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding BenefitsLabel}" Style="{StaticResource SectionLabel}" />
+                    <Label Text="{Binding Benefits}" Style="{StaticResource SecondaryLabel}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding RequiredDocumentsLabel}" Style="{StaticResource SectionLabel}" />
+                    <Label Text="{Binding RequiredDocuments}" Style="{StaticResource SecondaryLabel}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding LastUpdatedLabel}" Style="{StaticResource SectionLabel}" />
+                    <Label Text="{Binding LastUpdatedText}" Style="{StaticResource SecondaryLabel}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="{Binding ApplyNowText}" Command="{Binding OpenApplyUrlCommand}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

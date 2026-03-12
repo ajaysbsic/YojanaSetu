@@ -1,0 +1,96 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / .NET build artifacts
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.cache
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb
+*.svclog
+*.nupkg
+*.snupkg
+*.aps
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Rider / ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# NuGet
+*.nuget.props
+*.nuget.targets
+packages/
+!**/packages/build/
+
+# Test results / coverage
+[Tt]est[Rr]esult*/
+[Bb]enchmark[Dd]ot[Nn]et.Artifacts/
+coverage/
+coverage-*/
+*.coverage
+*.coveragexml
+TestResults/
+
+# ASP.NET / IIS Express
+.vs/
+
+# .NET user secrets and local settings
+secrets.json
+
+# MAUI / Xamarin artifacts
+*.userprefs
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.appxupload
+*.msixupload
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.npm/
+.yarn/
+
+# Vite / web build output
+admin-dashboard/dist/
+admin-dashboard/.vite/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Docker local overrides
+docker-compose.override.yml
+
+# Temporary files
+*.swp
+*.swn
+*~
+
+# Local tool outputs
+tmp-*.log

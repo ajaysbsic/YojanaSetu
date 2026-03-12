@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-YojanaSetu.DataIngestion-2c7c2521-6480-444a-8e7f-15d6f68db66f</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Hangfire.AspNetCore" Version="1.8.14" />
+    <PackageReference Include="Hangfire.PostgreSql" Version="1.20.8" />
+    <PackageReference Include="HtmlAgilityPack" Version="1.11.69" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\YojanaSetu.Domain\YojanaSetu.Domain.csproj" />
+    <ProjectReference Include="..\YojanaSetu.Persistence\YojanaSetu.Persistence.csproj" />
+    <ProjectReference Include="..\YojanaSetu.Application\YojanaSetu.Application.csproj" />
+  </ItemGroup>
+</Project>

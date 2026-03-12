@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, ...</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, ...</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>Yojana Setu</value></data>
+  <data name="SelectLanguage" xml:space="preserve"><value>Select Language</value></data>
+  <data name="Continue" xml:space="preserve"><value>Continue</value></data>
+  <data name="EligibilityTitle" xml:space="preserve"><value>Eligibility Questionnaire</value></data>
+  <data name="Step" xml:space="preserve"><value>Step</value></data>
+  <data name="Of" xml:space="preserve"><value>of</value></data>
+  <data name="Age" xml:space="preserve"><value>Age</value></data>
+  <data name="Income" xml:space="preserve"><value>Annual Income</value></data>
+  <data name="Gender" xml:space="preserve"><value>Gender</value></data>
+  <data name="Category" xml:space="preserve"><value>Category</value></data>
+  <data name="State" xml:space="preserve"><value>State</value></data>
+  <data name="OptionAny" xml:space="preserve"><value>Any</value></data>
+  <data name="OptionMale" xml:space="preserve"><value>Male</value></data>
+  <data name="OptionFemale" xml:space="preserve"><value>Female</value></data>
+  <data name="CategoryAll" xml:space="preserve"><value>All</value></data>
+  <data name="CategoryGeneral" xml:space="preserve"><value>General</value></data>
+  <data name="CategoryOBC" xml:space="preserve"><value>OBC</value></data>
+  <data name="CategorySC" xml:space="preserve"><value>SC</value></data>
+  <data name="CategoryST" xml:space="preserve"><value>ST</value></data>
+  <data name="CategoryEWS" xml:space="preserve"><value>EWS</value></data>
+  <data name="StateAll" xml:space="preserve"><value>All</value></data>
+  <data name="StateAndhraPradesh" xml:space="preserve"><value>Andhra Pradesh</value></data>
+  <data name="StateBihar" xml:space="preserve"><value>Bihar</value></data>
+  <data name="StateDelhi" xml:space="preserve"><value>Delhi</value></data>
+  <data name="StateGujarat" xml:space="preserve"><value>Gujarat</value></data>
+  <data name="StateKarnataka" xml:space="preserve"><value>Karnataka</value></data>
+  <data name="StateMaharashtra" xml:space="preserve"><value>Maharashtra</value></data>
+  <data name="StateRajasthan" xml:space="preserve"><value>Rajasthan</value></data>
+  <data name="StateTamilNadu" xml:space="preserve"><value>Tamil Nadu</value></data>
+  <data name="StateUttarPradesh" xml:space="preserve"><value>Uttar Pradesh</value></data>
+  <data name="LastUpdated" xml:space="preserve"><value>Last updated</value></data>
+  <data name="DaysAgo" xml:space="preserve"><value>days ago</value></data>
+  <data name="Farmer" xml:space="preserve"><value>Farmer</value></data>
+  <data name="Student" xml:space="preserve"><value>Student</value></data>
+  <data name="Disabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="BusinessOwner" xml:space="preserve"><value>Business Owner</value></data>
+  <data name="Next" xml:space="preserve"><value>Next</value></data>
+  <data name="Back" xml:space="preserve"><value>Back</value></data>
+  <data name="MatchSchemes" xml:space="preserve"><value>Find Schemes</value></data>
+  <data name="ResultsTitle" xml:space="preserve"><value>Eligible Schemes</value></data>
+  <data name="FavoritesTitle" xml:space="preserve"><value>Favorite Schemes</value></data>
+  <data name="ViewDetails" xml:space="preserve"><value>View Details</value></data>
+  <data name="NoResults" xml:space="preserve"><value>No schemes found for the selected criteria.</value></data>
+  <data name="NoFavorites" xml:space="preserve"><value>No favorite schemes yet. Bookmark schemes to see them here.</value></data>
+  <data name="SchemeDetails" xml:space="preserve"><value>Scheme Details</value></data>
+  <data name="Benefits" xml:space="preserve"><value>Benefits</value></data>
+  <data name="RequiredDocuments" xml:space="preserve"><value>Required Documents</value></data>
+  <data name="ApplyNow" xml:space="preserve"><value>Apply Now</value></data>
+  <data name="ValidationError" xml:space="preserve"><value>Please complete valid input for the current step.</value></data>
+  <data name="CachedMode" xml:space="preserve"><value>Showing cached results (offline mode).</value></data>
+  <data name="HomeTitle" xml:space="preserve"><value>Discover Schemes</value></data>
+  <data name="HomeSubtitle" xml:space="preserve"><value>Pick a quick path to schemes that matter to you</value></data>
+  <data name="CheckEligibility" xml:space="preserve"><value>Check Eligibility</value></data>
+  <data name="SchemesForFarmers" xml:space="preserve"><value>Schemes for Farmers</value></data>
+  <data name="SchemesForStudents" xml:space="preserve"><value>Schemes for Students</value></data>
+  <data name="SchemesForWomen" xml:space="preserve"><value>Schemes for Women</value></data>
+  <data name="TrendingSchemes" xml:space="preserve"><value>Trending Schemes</value></data>
+  <data name="HomeUsingCache" xml:space="preserve"><value>Showing cached home data (offline mode).</value></data>
+  <data name="MatchScore" xml:space="preserve"><value>Match Score</value></data>
+  <data name="FindingSchemes" xml:space="preserve"><value>Finding schemes...</value></data>
+  <data name="LoadingResults" xml:space="preserve"><value>Loading results...</value></data>
+  <data name="SearchingOfficial" xml:space="preserve"><value>No local match found. Checking official sources...</value></data>
+  <data name="OfficialResultsMode" xml:space="preserve"><value>Showing official listings from government sources.</value></data>
+  <data name="SplashTagline" xml:space="preserve"><value>Discover government schemes in minutes</value></data>
+</root>

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/YojanaSetu.API/YojanaSetu.API.csproj" />
+    <Project Path="src/YojanaSetu.Application/YojanaSetu.Application.csproj" />
+    <Project Path="src/YojanaSetu.Domain/YojanaSetu.Domain.csproj" />
+    <Project Path="src/YojanaSetu.Infrastructure/YojanaSetu.Infrastructure.csproj" />
+    <Project Path="src/YojanaSetu.Persistence/YojanaSetu.Persistence.csproj" />
+  </Folder>
+</Solution>
